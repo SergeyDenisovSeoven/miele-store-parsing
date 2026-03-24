@@ -1,0 +1,29 @@
+{
+  "items_total": 7,
+  "items_simple": 3,
+  "items_kit": 4,
+  "missing_fields": {
+    "identifier": 4
+  },
+  "manual_check_urls": [
+    "https://miele-store.ru/market/complects-miele/komplekt-miele-h-2861-bp-obsw-km-6520-fl-das-4630-obsw.html",
+    "https://miele-store.ru/market/complects-miele/komplekt-miele-h-7860-bp-obsw-cva7845-obsw-esw-7010-obsw.html",
+    "https://miele-store.ru/market/complects-miele/komplekt-miele-h-7460-b-obsw-cva7440-obsw-esw-7010-obsw.html",
+    "https://miele-store.ru/market/complects-miele/komplekt-miele-m7244tc-obsw-h-7260-bp-obsw.html"
+  ],
+  "products_csv_rows": 7,
+  "images_csv_rows": 46,
+  "docs_csv_rows": 74,
+  "specs_csv_rows": 154,
+  "icons_csv_rows": 71,
+  "kit_items_csv_rows": 11,
+  "crawl": {
+    "found_urls": 55,
+    "scheduled_urls": 6,
+    "parsed_items": 7,
+    "parsed_simple": 3,
+    "parsed_kit": 4,
+    "failed_urls": [],
+    "skipped_urls": []
+  }
+}

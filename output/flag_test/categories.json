@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Духовые шкафы",
+    "slug": "духовые-шкафы",
+    "full_path": "Духовые шкафы",
+    "children": [
+      {
+        "name": "Шириной 60 см",
+        "slug": "шириной-60-см",
+        "full_path": "Духовые шкафы > Шириной 60 см",
+        "children": [],
+        "product_slugs": [
+          "dukhovoy-shkaf-miele-h-7464-bpx-brws",
+          "dukhovoy-shkaf-miele-h-7262-bp-obsw"
+        ]
+      }
+    ],
+    "product_slugs": []
+  }
+]

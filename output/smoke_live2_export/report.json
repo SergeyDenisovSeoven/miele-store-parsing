@@ -1,0 +1,26 @@
+{
+  "items_total": 2,
+  "items_simple": 1,
+  "items_kit": 1,
+  "missing_fields": {
+    "identifier": 1
+  },
+  "manual_check_urls": [
+    "https://miele-store.ru/market/complects-miele/komplekt-miele-h-2861-bp-obsw-km-6520-fl-das-4630-obsw.html"
+  ],
+  "products_csv_rows": 2,
+  "images_csv_rows": 11,
+  "docs_csv_rows": 24,
+  "specs_csv_rows": 103,
+  "icons_csv_rows": 28,
+  "kit_items_csv_rows": 3,
+  "crawl": {
+    "found_urls": 2,
+    "scheduled_urls": 2,
+    "parsed_items": 2,
+    "parsed_simple": 1,
+    "parsed_kit": 1,
+    "failed_urls": [],
+    "skipped_urls": []
+  }
+}

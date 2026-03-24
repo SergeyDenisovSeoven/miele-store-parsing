@@ -1,0 +1,1587 @@
+{
+  "groups": [
+    {
+      "xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "name": "ОБЩИЕ ХАРАКТЕРИСТИКИ",
+      "sort": 100
+    },
+    {
+      "xml_id": "UPRAVLENIE",
+      "name": "УПРАВЛЕНИЕ",
+      "sort": 200
+    },
+    {
+      "xml_id": "FUNKTSII",
+      "name": "ФУНКЦИИ",
+      "sort": 300
+    },
+    {
+      "xml_id": "REZHIMY",
+      "name": "РЕЖИМЫ",
+      "sort": 400
+    },
+    {
+      "xml_id": "KOMFORT",
+      "name": "КОМФОРТ",
+      "sort": 500
+    },
+    {
+      "xml_id": "BEZOPASNOST",
+      "name": "БЕЗОПАСНОСТЬ",
+      "sort": 600
+    },
+    {
+      "xml_id": "KOMPLEKTATSIYA",
+      "name": "КОМПЛЕКТАЦИЯ",
+      "sort": 700
+    },
+    {
+      "xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "name": "ТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ",
+      "sort": 800
+    },
+    {
+      "xml_id": "DOPOLNITELNYE_KHARAKTERISTIKI",
+      "name": "Дополнительные характеристики",
+      "sort": 900
+    },
+    {
+      "xml_id": "KONSTRUKTSIYA",
+      "name": "КОНСТРУКЦИЯ",
+      "sort": 1000
+    },
+    {
+      "xml_id": "OSOBENNOSTI",
+      "name": "ОСОБЕННОСТИ",
+      "sort": 1100
+    },
+    {
+      "xml_id": "DOPOLNITELNYE_KHARAKTERISTIKI",
+      "name": "ДОПОЛНИТЕЛЬНЫЕ ХАРАКТЕРИСТИКИ",
+      "sort": 1200
+    },
+    {
+      "xml_id": "KONFORKI",
+      "name": "КОНФОРКИ",
+      "sort": 1300
+    },
+    {
+      "xml_id": "MOSHCHNOST_VAROCHNYKH_ZON",
+      "name": "МОЩНОСТЬ ВАРОЧНЫХ ЗОН",
+      "sort": 1400
+    },
+    {
+      "xml_id": "DIAMETR_VAROCHNYKH_ZON",
+      "name": "ДИАМЕТР ВАРОЧНЫХ ЗОН",
+      "sort": 1500
+    },
+    {
+      "xml_id": "DOPOLNITELNYE_PARAMETRY",
+      "name": "Дополнительные параметры",
+      "sort": 1600
+    }
+  ],
+  "properties": [
+    {
+      "xml_id": "SERIYA",
+      "name": "Серия",
+      "type": "S",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "VitroLine",
+        "PureLine"
+      ],
+      "product_slugs": [
+        "komplekt-miele-h-2861-bp-obsw-km-6520-fl-das-4630-obsw",
+        "komplekt-miele-h-7860-bp-obsw-cva7845-obsw-esw-7010-obsw",
+        "komplekt-miele-h-7460-b-obsw-cva7440-obsw-esw-7010-obsw",
+        "komplekt-miele-m7244tc-obsw-h-7260-bp-obsw",
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 5
+    },
+    {
+      "xml_id": "TEKHNIKA_V_KOMPLEKTE",
+      "name": "Техника в комплекте",
+      "type": "S",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "варочная панель + вытяжка + духовка",
+        "духовой шкаф + кофемашина + подогреватель",
+        "духовой шкаф + СВЧ"
+      ],
+      "product_slugs": [
+        "komplekt-miele-h-2861-bp-obsw-km-6520-fl-das-4630-obsw",
+        "komplekt-miele-h-7860-bp-obsw-cva7845-obsw-esw-7010-obsw",
+        "komplekt-miele-h-7460-b-obsw-cva7440-obsw-esw-7010-obsw",
+        "komplekt-miele-m7244tc-obsw-h-7260-bp-obsw"
+      ],
+      "product_count": 4
+    },
+    {
+      "xml_id": "TSVET_KOMPLEKTA",
+      "name": "Цвет комплекта",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "черный / нержавеющая сталь",
+        "черный"
+      ],
+      "product_slugs": [
+        "komplekt-miele-h-2861-bp-obsw-km-6520-fl-das-4630-obsw",
+        "komplekt-miele-h-7860-bp-obsw-cva7845-obsw-esw-7010-obsw",
+        "komplekt-miele-h-7460-b-obsw-cva7440-obsw-esw-7010-obsw",
+        "komplekt-miele-m7244tc-obsw-h-7260-bp-obsw"
+      ],
+      "product_count": 4
+    },
+    {
+      "xml_id": "TIP_UPRAVLENIYA",
+      "name": "Тип управления",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "электронное"
+      ],
+      "product_slugs": [
+        "komplekt-miele-h-2861-bp-obsw-km-6520-fl-das-4630-obsw",
+        "komplekt-miele-h-7860-bp-obsw-cva7845-obsw-esw-7010-obsw",
+        "komplekt-miele-h-7460-b-obsw-cva7440-obsw-esw-7010-obsw",
+        "komplekt-miele-m7244tc-obsw-h-7260-bp-obsw"
+      ],
+      "product_count": 4
+    },
+    {
+      "xml_id": "SPOSOB_PODKLYUCHENIYA",
+      "name": "Способ подключения",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "электрический"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "VID_PRIBORA",
+      "name": "Вид прибора",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "полноразмерный шириной 60 см"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "OSOBENNOSTI_DUKHOVOGO_SHKAFA",
+      "name": "Особенности духового шкафа",
+      "type": "S",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "с пиролитической очисткой"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "OBEM_L",
+      "name": "Объем, л",
+      "type": "S",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "76"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "TSVET",
+      "name": "Цвет",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "черный обсидиан Obsidian Black"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 2
+    },
+    {
+      "xml_id": "KOLICHESTVO_UROVNEY_PRIGOTOVLENIYA",
+      "name": "Количество уровней приготовления",
+      "type": "S",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "5"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "DISPLEY",
+      "name": "Дисплей",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "семисегментный EasyControl"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "TAYMER",
+      "name": "Таймер",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "INDIKATSIYA_FAKTICHESKOY_TEMPERATURY",
+      "name": "Индикация фактической температуры",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "AVTOMATICHESKIE_PROGRAMMY",
+      "name": "Автоматические программы",
+      "type": "S",
+      "group_xml_id": "FUNKTSII",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "BYSTRYY_RAZOGREV",
+      "name": "Быстрый разогрев",
+      "type": "S",
+      "group_xml_id": "FUNKTSII",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "KOLICHESTVO_REZHIMOV_RABOTY",
+      "name": "Количество режимов работы",
+      "type": "L",
+      "group_xml_id": "REZHIMY",
+      "values": [
+        "6"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "GRIL",
+      "name": "Гриль",
+      "type": "S",
+      "group_xml_id": "REZHIMY",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "KONVEKTSIYA_PLYUS",
+      "name": "Конвекция плюс",
+      "type": "S",
+      "group_xml_id": "REZHIMY",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "INTENSIVNOE_VYPEKANIE",
+      "name": "Интенсивное выпекание",
+      "type": "S",
+      "group_xml_id": "REZHIMY",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "VERKHNIY_NIZHNIY_ZHAR",
+      "name": "Верхний/нижний жар",
+      "type": "S",
+      "group_xml_id": "REZHIMY",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "GRIL_S_OBDUVOM",
+      "name": "Гриль с обдувом",
+      "type": "S",
+      "group_xml_id": "REZHIMY",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "OCHISTKA",
+      "name": "Очистка",
+      "type": "S",
+      "group_xml_id": "KOMFORT",
+      "values": [
+        "пиролитическая"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "DVERTSA_CLEANGLASS",
+      "name": "Дверца CleanGlass",
+      "type": "S",
+      "group_xml_id": "KOMFORT",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "TIP_OSVESHCHENIYA",
+      "name": "Тип освещения",
+      "type": "L",
+      "group_xml_id": "KOMFORT",
+      "values": [
+        "1 галогенный светильник"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "TELESKOPICHESKIE_NAPRAVLYAYUSHCHIE",
+      "name": "Телескопические направляющие",
+      "type": "S",
+      "group_xml_id": "KOMFORT",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "OSOBENNOSTI_TELESKOPICHESKIKH_NAPRAVLYAYUSHCHIKH",
+      "name": "Особенности телескопических направляющих",
+      "type": "S",
+      "group_xml_id": "KOMFORT",
+      "values": [
+        "FlexiClip 1 пара"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "TEKHNOLOGIYA_SOFTCLOSE",
+      "name": "Технология SoftClose",
+      "type": "S",
+      "group_xml_id": "KOMFORT",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "SISTEMA_OKHLAZHDENIYA_PRIBORA_S_13AB",
+      "name": "Система охлаждения прибора с холодным фронтом",
+      "type": "S",
+      "group_xml_id": "BEZOPASNOST",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "ZASHCHITNOE_OTKLYUCHENIE",
+      "name": "Защитное отключение",
+      "type": "S",
+      "group_xml_id": "BEZOPASNOST",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "BLOKIROVKA_ZAPUSKA",
+      "name": "Блокировка запуска",
+      "type": "S",
+      "group_xml_id": "BEZOPASNOST",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 2
+    },
+    {
+      "xml_id": "BLOKIROVKA_DVERTSY_VO_VREMYA_E3DA",
+      "name": "Блокировка дверцы во время пиролитической чистки",
+      "type": "S",
+      "group_xml_id": "BEZOPASNOST",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "PROTIVEN_DLYA_VYPECHKI_S_74D3",
+      "name": "Противень для выпечки с покрытием PerfectClean",
+      "type": "L",
+      "group_xml_id": "KOMPLEKTATSIYA",
+      "values": [
+        "1"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "UNIVERSALNYY_PROTIVEN_S_POKRYTIEM_463B",
+      "name": "Универсальный противень с покрытием PerfectClean",
+      "type": "L",
+      "group_xml_id": "KOMPLEKTATSIYA",
+      "values": [
+        "1"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "RESHETKA_DLYA_VYPECHKI_I_B7EC",
+      "name": "Решётка для выпечки и запекания",
+      "type": "S",
+      "group_xml_id": "KOMPLEKTATSIYA",
+      "values": [
+        "1"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "MOSHCHNOST_KVT",
+      "name": "Мощность, кВт",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "3.6",
+        "6.7"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 2
+    },
+    {
+      "xml_id": "VYSOTA_SM",
+      "name": "Высота, см",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "59.6",
+        "43.6",
+        "4.6"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "SHIRINA_SM",
+      "name": "Ширина, см",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "59.5",
+        "59.6",
+        "59.2"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "GLUBINA_SM",
+      "name": "Глубина, см",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "56.8",
+        "27.9",
+        "49.2"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "VYSOTA_NISHI_DLYA_VSTRAIVANIYA_D322",
+      "name": "Высота ниши для встраивания, см",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "59-59.5"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "SHIRINA_NISHI_DLYA_VSTRAIVANIYA_E21D",
+      "name": "Ширина ниши для встраивания, см",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "56-56.8",
+        "59.6"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 2
+    },
+    {
+      "xml_id": "GLUBINA_NISHI_DLYA_VSTRAIVANIYA_8D58",
+      "name": "Глубина ниши для встраивания, см",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "55",
+        "49.6"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 2
+    },
+    {
+      "xml_id": "VYSOTA_UPAKOVKI_SM",
+      "name": "Высота упаковки, см",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "73",
+        "52",
+        "13"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "SHIRINA_UPAKOVKI_SM",
+      "name": "Ширина упаковки, см",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "69",
+        "72",
+        "60"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "GLUBINA_UPAKOVKI_SM",
+      "name": "Глубина упаковки, см",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "67",
+        "40",
+        "79"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "VES_KG",
+      "name": "Вес, кг",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "47",
+        "12",
+        "8"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "VES_BRUTTO_KG",
+      "name": "Вес брутто, кг",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "54",
+        "14"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 2
+    },
+    {
+      "xml_id": "NAPRYAZHENIE_V",
+      "name": "Напряжение, В",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "220",
+        "230"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "CHASTOTA_GTS",
+      "name": "Частота, Гц",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "50"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "DLINA_SETEVOGO_KABELYA_M",
+      "name": "Длина сетевого кабеля, м",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "1.5",
+        "1.4"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "ARTIKUL",
+      "name": "Артикул",
+      "type": "S",
+      "group_xml_id": "DOPOLNITELNYE_KHARAKTERISTIKI",
+      "values": [
+        "22286125",
+        "28S4630",
+        "26652070"
+      ],
+      "product_slugs": [
+        "dukhovoy-shkaf-miele-h-2861-bp-obsw",
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 3
+    },
+    {
+      "xml_id": "TIP_VYTYAZHKI",
+      "name": "Тип вытяжки",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "встраиваемая в шкаф"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "UDOBNOE_DLYA_CHISTKI_POKRYTIE_F2C6",
+      "name": "Удобное для чистки покрытие внутренней части корпуса CleanCover",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "REZHIM_OTVODA",
+      "name": "Режим отвода",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "REZHIM_RETSIRKULYATSII",
+      "name": "Режим рециркуляции",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "ELEMENTY_UPRAVLENIYA",
+      "name": "Элементы управления",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "SmartSelect",
+        "сенсорные EasySelect"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw",
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 2
+    },
+    {
+      "xml_id": "UROVNI_MOSHCHNOSTI_KROME_INTENSIVNOY_4646",
+      "name": "Уровни мощности (кроме интенсивной ступени)",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "3"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "INTENSIVNAYA_STUPEN_MOSHCHNOSTI",
+      "name": "Интенсивная ступень мощности",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "OSTATOCHNYY_KHOD_MOTORA",
+      "name": "Остаточный ход мотора",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "5 и 15 минут"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "FILTRY",
+      "name": "Фильтры",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "жировой"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "INDIKATOR_ZAGRYAZNENIYA_FILTRA",
+      "name": "Индикатор загрязнения фильтра",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "KOLICHESTVO_ZHIROULAVLIVAYUSHCHIKH_FILTROV_IZ_CA36",
+      "name": "Количество жироулавливающих фильтров из нержавеющей стали",
+      "type": "S",
+      "group_xml_id": "KONSTRUKTSIYA",
+      "values": [
+        "1"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "ZHIROULAVLIVAYUSHCHIE_FILTRY_MOZHNO_MYT_B390",
+      "name": "Жироулавливающие фильтры можно мыть в посудомоечной машине",
+      "type": "S",
+      "group_xml_id": "KONSTRUKTSIYA",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "PODSVETKA",
+      "name": "Подсветка",
+      "type": "S",
+      "group_xml_id": "KONSTRUKTSIYA",
+      "values": [
+        "светодиодная"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "OSVESHCHENIE_S_FUNKTSIEY_DIMMER",
+      "name": "Освещение с функцией Dimmer",
+      "type": "S",
+      "group_xml_id": "KONSTRUKTSIYA",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "VENTILYATOR_DVOYNOGO_DEYSTVIYA",
+      "name": "Вентилятор двойного действия",
+      "type": "S",
+      "group_xml_id": "KONSTRUKTSIYA",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "MOTOR",
+      "name": "Мотор",
+      "type": "S",
+      "group_xml_id": "KONSTRUKTSIYA",
+      "values": [
+        "EC-мотор"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "AKTIVNYY_UGOLNYY_FILTR_ZAKAZYVAETSYA_E32D",
+      "name": "Активный угольный фильтр (заказывается отдельно)",
+      "type": "S",
+      "group_xml_id": "KONSTRUKTSIYA",
+      "values": [
+        "Угольные фильтры Active AirClean с корпусом Miele"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "AVTOMATICHESKAYA_FUNKTSIYA_CONCTIVITY",
+      "name": "Автоматическая функция Con@ctivity",
+      "type": "S",
+      "group_xml_id": "OSOBENNOSTI",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "KLASS_ENERGOEFFEKTIVNOSTI",
+      "name": "Класс энергоэффективности",
+      "type": "L",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "A, B (старый A+++)"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "OBSHCHAYA_POTREBLYAEMAYA_MOSHCHNOST_KVT",
+      "name": "Общая потребляемая мощность, кВт",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "0.16"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "VYSOTA_VSTRAIVANIYA_SM",
+      "name": "Высота встраивания, см",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "43"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "VYTYAZHNAYA_MOSHCHNOST_NA_1_015B",
+      "name": "Вытяжная мощность на 1 ступени, м³/ч",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "165"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "VYTYAZHNAYA_MOSHCHNOST_NA_INTENSIVNOY_3674",
+      "name": "Вытяжная мощность на интенсивной ступени, м³/ч",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "695"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "ZVUKOVAYA_MOSHCHNOST_NA_1_00A1",
+      "name": "Звуковая мощность на 1 ступени, дБ",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "38"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "ZVUKOVAYA_MOSHCHNOST_NA_INTENSIVNOY_ED45",
+      "name": "Звуковая мощность на интенсивной ступени, дБ",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "77"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "KOLICHESTVO_LAMP",
+      "name": "Количество ламп",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "1"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "MOSHCHNOST_OSVESHCHENIYA",
+      "name": "Мощность освещения",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "3"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "PREDOKHRANITEL_A",
+      "name": "Предохранитель, А",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "10"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "KOLICHESTVO_FAZ",
+      "name": "Количество фаз",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "1"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "DIAMETR_SHTUTSERA_VOZDUKHOVODA_MM",
+      "name": "Диаметр штуцера воздуховода, мм",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "150"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "OBRATNYY_KLAPAN",
+      "name": "Обратный клапан",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "vytyazhka-miele-das-4630-obsw"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "TIP",
+      "name": "Тип",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "Независимая"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "VID_NAGREVA",
+      "name": "Вид нагрева",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "электрический"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "OSOBENNOSTI_USTANOVKI",
+      "name": "Особенности установки",
+      "type": "S",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "на уровне со столешницей"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "MATERIAL_PANELI_KONFOROK",
+      "name": "Материал панели конфорок",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "стеклокерамика"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "TSVET_PANELI_KONFOROK",
+      "name": "Цвет панели конфорок",
+      "type": "L",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "черный"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "OSOBENNOSTI_DIZAYNA",
+      "name": "Особенности дизайна",
+      "type": "S",
+      "group_xml_id": "OBSHCHIE_KHARAKTERISTIKI",
+      "values": [
+        "без рамки"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "STUPENI_MOSHCHNOSTI",
+      "name": "Ступени мощности",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "1-9"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "KUKHONNYY_BUDILNIK",
+      "name": "Кухонный будильник",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "INDIKATSIYA_RABOTY",
+      "name": "Индикация работы",
+      "type": "S",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "INDIVIDUALNYE_NASTROYKI_NAPRIMER_ZVUKOVYE_3CE5",
+      "name": "Индивидуальные настройки (например, звуковые сигналы)",
+      "type": "L",
+      "group_xml_id": "UPRAVLENIE",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "FUNKTSIYA_STOPGO",
+      "name": "Функция Stop&Go",
+      "type": "S",
+      "group_xml_id": "FUNKTSII",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "FUNKTSIYA_VOSSTANOVLENIYA_PARAMETROV",
+      "name": "Функция восстановления параметров",
+      "type": "S",
+      "group_xml_id": "FUNKTSII",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "AVTOMATICHESKOE_VYKLYUCHENIE_VSEKH_KONFOROK",
+      "name": "Автоматическое выключение всех конфорок",
+      "type": "S",
+      "group_xml_id": "FUNKTSII",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "AVTOMATIKA_ZAKIPANIYA",
+      "name": "Автоматика закипания",
+      "type": "S",
+      "group_xml_id": "FUNKTSII",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "KOLICHESTVO_KONFOROK",
+      "name": "Количество конфорок",
+      "type": "S",
+      "group_xml_id": "KONFORKI",
+      "values": [
+        "4"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "LEVAYA_DALNYAYA_VT",
+      "name": "Левая дальняя, Вт",
+      "type": "S",
+      "group_xml_id": "MOSHCHNOST_VAROCHNYKH_ZON",
+      "values": [
+        "1500"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "LEVAYA_BLIZHNYAYA_VT",
+      "name": "Левая ближняя, Вт",
+      "type": "S",
+      "group_xml_id": "MOSHCHNOST_VAROCHNYKH_ZON",
+      "values": [
+        "1800"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "PRAVAYA_DALNYAYA_VT",
+      "name": "Правая дальняя, Вт",
+      "type": "S",
+      "group_xml_id": "MOSHCHNOST_VAROCHNYKH_ZON",
+      "values": [
+        "750 / 2200"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "PRAVAYA_BLIZHNYAYA_VT",
+      "name": "Правая ближняя, Вт",
+      "type": "S",
+      "group_xml_id": "MOSHCHNOST_VAROCHNYKH_ZON",
+      "values": [
+        "1200"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "LEVAYA_DALNYAYA_MM",
+      "name": "Левая дальняя, мм",
+      "type": "S",
+      "group_xml_id": "DIAMETR_VAROCHNYKH_ZON",
+      "values": [
+        "160"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "LEVAYA_BLIZHNYAYA_MM",
+      "name": "Левая ближняя, мм",
+      "type": "S",
+      "group_xml_id": "DIAMETR_VAROCHNYKH_ZON",
+      "values": [
+        "180"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "PRAVAYA_DALNYAYA_MM",
+      "name": "Правая дальняя, мм",
+      "type": "S",
+      "group_xml_id": "DIAMETR_VAROCHNYKH_ZON",
+      "values": [
+        "120 / 210"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "PRAVAYA_BLIZHNYAYA_MM",
+      "name": "Правая ближняя, мм",
+      "type": "S",
+      "group_xml_id": "DIAMETR_VAROCHNYKH_ZON",
+      "values": [
+        "145"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "FUNKTSIYA_BLOKIROVKI",
+      "name": "Функция блокировки",
+      "type": "S",
+      "group_xml_id": "BEZOPASNOST",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "VSTROENNYY_OKHLAZHDAYUSHCHIY_VENTILYATOR",
+      "name": "Встроенный охлаждающий вентилятор",
+      "type": "S",
+      "group_xml_id": "BEZOPASNOST",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "ZASHCHITA_OT_PEREGREVA",
+      "name": "Защита от перегрева",
+      "type": "S",
+      "group_xml_id": "BEZOPASNOST",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "INDIKATOR_OSTATOCHNOGO_TEPLA",
+      "name": "Индикатор остаточного тепла",
+      "type": "S",
+      "group_xml_id": "BEZOPASNOST",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "MINIMALNAYA_TOLSHCHINA_STOLESHNITSY_MM",
+      "name": "Минимальная толщина столешницы, мм",
+      "type": "S",
+      "group_xml_id": "TEKHNICHESKIE_KHARAKTERISTIKI",
+      "values": [
+        "10"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    },
+    {
+      "xml_id": "SKREBOK_DLYA_CHISTKI_STEKLOKERAMIKI",
+      "name": "Скребок для чистки стеклокерамики",
+      "type": "S",
+      "group_xml_id": "DOPOLNITELNYE_KHARAKTERISTIKI",
+      "values": [
+        "Есть"
+      ],
+      "product_slugs": [
+        "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+      ],
+      "product_count": 1
+    }
+  ]
+}

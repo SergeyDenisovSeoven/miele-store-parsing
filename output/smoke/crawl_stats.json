@@ -1,0 +1,9 @@
+{
+  "found_urls": 0,
+  "scheduled_urls": 0,
+  "parsed_items": 0,
+  "parsed_simple": 0,
+  "parsed_kit": 0,
+  "failed_urls": [],
+  "skipped_urls": []
+}

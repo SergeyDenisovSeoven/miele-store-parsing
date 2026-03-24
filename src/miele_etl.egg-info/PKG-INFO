@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: miele-etl
+Version: 0.1.0
+Summary: Scrapy ETL for miele-store.ru catalog migration
+Requires-Python: >=3.11
+Requires-Dist: pydantic<3,>=2.8
+Requires-Dist: scrapy<3,>=2.11
+Requires-Dist: lxml<6,>=5.2
+Requires-Dist: parsel<2,>=1.8

@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Комплекты",
+    "slug": "комплекты",
+    "full_path": "Комплекты",
+    "children": [],
+    "product_slugs": [
+      "komplekt-miele-h-2861-bp-obsw-km-6520-fl-das-4630-obsw",
+      "komplekt-miele-h-7860-bp-obsw-cva7845-obsw-esw-7010-obsw",
+      "komplekt-miele-h-7460-b-obsw-cva7440-obsw-esw-7010-obsw",
+      "komplekt-miele-m7244tc-obsw-h-7260-bp-obsw"
+    ]
+  },
+  {
+    "name": "Духовые шкафы",
+    "slug": "духовые-шкафы",
+    "full_path": "Духовые шкафы",
+    "children": [
+      {
+        "name": "Шириной 60 см",
+        "slug": "шириной-60-см",
+        "full_path": "Духовые шкафы > Шириной 60 см",
+        "children": [],
+        "product_slugs": [
+          "dukhovoy-shkaf-miele-h-2861-bp-obsw"
+        ]
+      }
+    ],
+    "product_slugs": []
+  },
+  {
+    "name": "Вытяжки",
+    "slug": "вытяжки",
+    "full_path": "Вытяжки",
+    "children": [
+      {
+        "name": "Встраиваемые",
+        "slug": "встраиваемые",
+        "full_path": "Вытяжки > Встраиваемые",
+        "children": [],
+        "product_slugs": [
+          "vytyazhka-miele-das-4630-obsw"
+        ]
+      }
+    ],
+    "product_slugs": []
+  },
+  {
+    "name": "Варочные панели",
+    "slug": "варочные-панели",
+    "full_path": "Варочные панели",
+    "children": [
+      {
+        "name": "Стеклокерамические",
+        "slug": "стеклокерамические",
+        "full_path": "Варочные панели > Стеклокерамические",
+        "children": [],
+        "product_slugs": [
+          "steklokeramicheskaya-varochnaya-panel-miele-km-6520-fl"
+        ]
+      }
+    ],
+    "product_slugs": []
+  }
+]

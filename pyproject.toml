@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "miele-etl"
+version = "0.1.0"
+description = "Scrapy ETL for miele-store.ru catalog migration"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.8,<3",
+    "scrapy>=2.11,<3",
+    "lxml>=5.2,<6",
+    "parsel>=1.8,<2",
+]
+
+[project.scripts]
+miele-etl = "miele_etl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

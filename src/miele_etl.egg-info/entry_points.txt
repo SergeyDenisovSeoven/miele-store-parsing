@@ -1,0 +1,2 @@
+[console_scripts]
+miele-etl = miele_etl.cli:main

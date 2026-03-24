@@ -1,0 +1,22 @@
+{
+  "items_total": 2,
+  "items_simple": 2,
+  "items_kit": 0,
+  "missing_fields": {},
+  "manual_check_urls": [],
+  "products_csv_rows": 2,
+  "images_csv_rows": 20,
+  "docs_csv_rows": 23,
+  "specs_csv_rows": 115,
+  "icons_csv_rows": 30,
+  "kit_items_csv_rows": 0,
+  "crawl": {
+    "found_urls": 25,
+    "scheduled_urls": 1,
+    "parsed_items": 2,
+    "parsed_simple": 2,
+    "parsed_kit": 0,
+    "failed_urls": [],
+    "skipped_urls": []
+  }
+}

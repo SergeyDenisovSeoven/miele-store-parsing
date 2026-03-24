@@ -1,0 +1,4 @@
+category_key,parent_key,name,slug,level,full_path
+dba27c3332f3f0b5651c1a2691ccb8b697bd3ad5,,Духовые шкафы,духовые-шкафы,1,Духовые шкафы
+e8d49ee9cba0751ce9610f39cfc544e56d1ecb13,dba27c3332f3f0b5651c1a2691ccb8b697bd3ad5,Шириной 60 см,шириной-60-см,2,Духовые шкафы > Шириной 60 см
+396fded9d8df2d1851a6cc40a14c879ebd944ccf,,Комплекты,комплекты,1,Комплекты

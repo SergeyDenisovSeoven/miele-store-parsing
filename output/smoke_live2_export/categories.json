@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Духовые шкафы",
+    "slug": "духовые-шкафы",
+    "full_path": "Духовые шкафы",
+    "children": [
+      {
+        "name": "Шириной 60 см",
+        "slug": "шириной-60-см",
+        "full_path": "Духовые шкафы > Шириной 60 см",
+        "children": [],
+        "product_slugs": [
+          "dukhovoy-shkaf-miele-h-7464-bpx-brws"
+        ]
+      }
+    ],
+    "product_slugs": []
+  },
+  {
+    "name": "Комплекты",
+    "slug": "комплекты",
+    "full_path": "Комплекты",
+    "children": [],
+    "product_slugs": [
+      "komplekt-miele-h-2861-bp-obsw-km-6520-fl-das-4630-obsw"
+    ]
+  }
+]
